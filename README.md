@@ -133,9 +133,9 @@
 
 ### ⚡ Actividad reciente
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#57](https://github.com/deiviiss/dream-nails/pull/57) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
-2. 💪 Opened PR [#57](https://github.com/deiviiss/dream-nails/pull/57) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
-3. 🎉 Merged PR [#56](https://github.com/deiviiss/dream-nails/pull/56) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
-4. 💪 Opened PR [#56](https://github.com/deiviiss/dream-nails/pull/56) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
-5. 🎉 Merged PR [#32](https://github.com/deiviiss/esl-academic/pull/32) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
+1. 🎉 Merged PR [#59](https://github.com/deiviiss/dream-nails/pull/59) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
+2. 💪 Opened PR [#59](https://github.com/deiviiss/dream-nails/pull/59) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
+3. 🎉 Merged PR [#58](https://github.com/deiviiss/dream-nails/pull/58) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
+4. 💪 Opened PR [#58](https://github.com/deiviiss/dream-nails/pull/58) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
+5. 🎉 Merged PR [#57](https://github.com/deiviiss/dream-nails/pull/57) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
 <!--END_SECTION:activity-->
