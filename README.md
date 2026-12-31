@@ -133,9 +133,9 @@
 
 ### ⚡ Actividad reciente
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#35](https://github.com/deiviiss/esl-academic/pull/35) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
-2. 💪 Opened PR [#35](https://github.com/deiviiss/esl-academic/pull/35) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
-3. 🎉 Merged PR [#78](https://github.com/deiviiss/dream-nails/pull/78) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
-4. 💪 Opened PR [#78](https://github.com/deiviiss/dream-nails/pull/78) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
-5. 🎉 Merged PR [#77](https://github.com/deiviiss/dream-nails/pull/77) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
+1. 🎉 Merged PR [#36](https://github.com/deiviiss/esl-academic/pull/36) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
+2. 💪 Opened PR [#36](https://github.com/deiviiss/esl-academic/pull/36) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
+3. 🎉 Merged PR [#35](https://github.com/deiviiss/esl-academic/pull/35) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
+4. 💪 Opened PR [#35](https://github.com/deiviiss/esl-academic/pull/35) in [deiviiss/esl-academic](https://github.com/deiviiss/esl-academic)
+5. 🎉 Merged PR [#78](https://github.com/deiviiss/dream-nails/pull/78) in [deiviiss/dream-nails](https://github.com/deiviiss/dream-nails)
 <!--END_SECTION:activity-->
